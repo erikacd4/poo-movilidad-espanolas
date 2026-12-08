@@ -1,5 +1,7 @@
 # Aplicación de principios y patrones
 
+La ampliación de la opción 34 mantiene los principios y patrones justificados en este documento. Administrador prepara la consulta, MenuConsola gestiona la interacción y ArchivoReporte escribe el archivo. Esta separación mantiene la responsabilidad única: cambiar la escritura del reporte no obliga a cambiar sus filtros. No se incorpora un nuevo principio o patrón a los seleccionados para el diseño original.
+
 Seleccionamos tres principios SOLID: responsabilidad única, abierto/cerrado y sustitución de Liskov. Los cuatro patrones GRASP son Experto, Creador, Controlador y Polimorfismo.
 
 La revisión parte del diagrama inicial. Algunas separaciones y la jerarquía de vehículos ya estaban presentes: se mantienen y se justifican. Las incorporaciones y precisiones finales se detallan en [Cambios del diseño](cambios_diseno.md).
