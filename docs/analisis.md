@@ -177,3 +177,7 @@ Los traslados del operador se registran como redistribuciones y no se contabiliz
 
 Consideramos que el reporte utiliza todos los reportes de falla conservados, incluidos los atendidos, y ordena los vehículos
 de mayor a menor cantidad de reportes.
+
+## Ampliación: consulta por vehículo y fechas
+
+El administrador puede consultar los viajes de un vehículo concreto dentro de un intervalo de fechas y exportar el resultado a texto. Se filtra por fecha de inicio, incluyendo ambos días. Se muestran los viajes abiertos, cerrados y cancelados. Si no existen coincidencias, se informa mediante un mensaje. El detalle está en el caso de uso Consultar viajes de un vehículo entre fechas.
