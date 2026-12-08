@@ -498,3 +498,39 @@ El operador está registrado en el sistema.
 ### Aclaración
 
 Reportar el vehículo como perdido no equivale a registrar una devolución. No se inventan una estación de devolución ni un momento de fin del viaje.
+
+
+## Consultar viajes de un vehículo entre fechas
+
+### Actor
+
+Administrador.
+
+### Precondición
+
+Existen un administrador y un vehículo registrados en el sistema.
+
+### Flujo principal
+
+1. El administrador solicita consultar los viajes de un vehículo entre fechas mediante la opción 34.
+2. El sistema permite seleccionar al administrador y al vehículo.
+3. El administrador ingresa la fecha inicial y la fecha final con formato AAAA-MM-DD.
+4. El sistema comprueba que las fechas sean válidas y que la final no sea anterior a la inicial.
+5. El sistema selecciona los viajes del vehículo cuya fecha de inicio se encuentre dentro del intervalo, incluyendo ambos días.
+6. El sistema muestra el código del vehículo, las fechas de consulta y, por cada viaje, el nombre y documento del usuario, el inicio, el fin y el estado.
+7. El sistema pregunta si se desea guardar el reporte en un archivo de texto.
+8. El administrador responde N y termina la consulta.
+
+### Flujos alternativos
+
+- Si no existen viajes que cumplan los filtros, el sistema informa que no hay viajes del vehículo en esas fechas. También permite guardar ese mensaje.
+- Si una fecha es imposible o tiene un formato incorrecto, el sistema informa el error y vuelve al menú.
+- Si la fecha final es anterior a la inicial, el sistema informa el error y vuelve al menú.
+- Si se selecciona un elemento inexistente o un empleado que no es administrador, el sistema informa el error y vuelve al menú.
+- Si se responde S en el paso 8, el sistema solicita el nombre o la ruta del archivo, guarda el reporte y confirma el guardado. Si el archivo ya existe, reemplaza su contenido.
+- Si se produce un error de escritura, el sistema informa que no pudo guardar el reporte y vuelve al menú.
+- Si se responde algo distinto de S o N, el sistema solicita indicar una respuesta válida mediante un mensaje y vuelve al menú. No genera un archivo.
+
+### Criterios de la consulta
+
+El filtro se aplica a la fecha de inicio del viaje, sin considerar la hora. Se incluyen viajes abiertos, cerrados y cancelados. Si el viaje está abierto, el fin se muestra como Sin devolución. Un usuario puede aparecer varias veces si realizó varios viajes coincidentes. La consulta y la exportación no modifican los viajes ni el saldo.
