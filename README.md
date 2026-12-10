@@ -8,14 +8,21 @@ Integrantes: Érika Concha y Sofía Fontán. Grupo: Españolas.
 
 ## Etapa 1: análisis y diseño
 
-- [Requisitos, reglas de negocio y supuestos](docs/analisis.md).
-- [Descripción de los casos de uso](docs/casos_de_uso.md).
-- [Diagramas UML e imágenes](docs/uml/README.md).
-- [Explicación de las dos secuencias](docs/diagramas_secuencia.md).
-- [Aplicación de 3 SOLID y 4 GRASP](docs/aplicacion_patrones.md).
-- [Cambios del diseño inicial al final](docs/cambios_diseno.md).
-- [Plan de pruebas y resultados](docs/plan_pruebas.pdf)
-- [Informe final](docs/INFORMEFINAL.pdf)
+# Documentación actualizada
+
+- [Mejora y diagramas en PDF](Mejora_consulta_reportes.pdf)
+- [Análisis](analisis.md)
+- [Casos de uso](casos_de_uso.md)
+- [Cambios de diseño](cambios_diseno.md)
+- [Principios y patrones del diseño original](aplicacion_patrones.md)
+- [Diagrama de clases final](uml/diagrama_clases_final.png)
+- [Vista ampliada de las clases de la mejora](uml/detalle_mejora_reportes.png)
+- [Diagrama de casos de uso](uml/casos_de_uso.png)
+- [Diagrama de clases inicial](uml/diagrama_clases_inicial.png)
+- [Secuencia de retiro](uml/secuencia_retirar_vehiculo.png)
+- [Secuencia de devolución](uml/secuencia_devolver_vehiculo.png)
+
+
   
 
 
